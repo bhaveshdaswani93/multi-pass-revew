@@ -1,0 +1,245 @@
+{
+  "note": "Past review findings: the verifier's confidence score and what the developer decided (confirmed = real issue, dismissed = not a problem). Used to pick the routing threshold from evidence.",
+  "findings": [
+    {
+      "id": "F-001",
+      "confidence": 0.97,
+      "developer_outcome": "confirmed",
+      "summary": "None not checked before .strip() in address parser"
+    },
+    {
+      "id": "F-002",
+      "confidence": 0.95,
+      "developer_outcome": "confirmed",
+      "summary": "Off-by-one in pagination end index"
+    },
+    {
+      "id": "F-003",
+      "confidence": 0.94,
+      "developer_outcome": "confirmed",
+      "summary": "Refund total ignores discount on bundle lines"
+    },
+    {
+      "id": "F-004",
+      "confidence": 0.93,
+      "developer_outcome": "confirmed",
+      "summary": "Missing await on send_email() call"
+    },
+    {
+      "id": "F-005",
+      "confidence": 0.92,
+      "developer_outcome": "dismissed",
+      "summary": "Possible SQL injection (value is a bound parameter)"
+    },
+    {
+      "id": "F-006",
+      "confidence": 0.91,
+      "developer_outcome": "confirmed",
+      "summary": "Timezone-naive datetime compared with aware one"
+    },
+    {
+      "id": "F-007",
+      "confidence": 0.91,
+      "developer_outcome": "confirmed",
+      "summary": "Retry loop never increments attempt counter"
+    },
+    {
+      "id": "F-008",
+      "confidence": 0.9,
+      "developer_outcome": "confirmed",
+      "summary": "Order status 'cancelled' not handled in switch"
+    },
+    {
+      "id": "F-009",
+      "confidence": 0.9,
+      "developer_outcome": "confirmed",
+      "summary": "Cents passed where dollars expected to tax API"
+    },
+    {
+      "id": "F-010",
+      "confidence": 0.89,
+      "developer_outcome": "confirmed",
+      "summary": "Wrong key 'orderId' vs 'order_id' in webhook payload"
+    },
+    {
+      "id": "F-011",
+      "confidence": 0.88,
+      "developer_outcome": "confirmed",
+      "summary": "Exception swallowed, error never logged"
+    },
+    {
+      "id": "F-012",
+      "confidence": 0.87,
+      "developer_outcome": "dismissed",
+      "summary": "Function too long (style only)"
+    },
+    {
+      "id": "F-013",
+      "confidence": 0.86,
+      "developer_outcome": "confirmed",
+      "summary": "Empty list makes max() raise ValueError"
+    },
+    {
+      "id": "F-014",
+      "confidence": 0.85,
+      "developer_outcome": "confirmed",
+      "summary": "Cache key misses currency, mixes USD and EUR"
+    },
+    {
+      "id": "F-015",
+      "confidence": 0.84,
+      "developer_outcome": "confirmed",
+      "summary": "Test asserts on mock, not on result"
+    },
+    {
+      "id": "F-016",
+      "confidence": 0.83,
+      "developer_outcome": "dismissed",
+      "summary": "Unused import flagged as bug"
+    },
+    {
+      "id": "F-017",
+      "confidence": 0.82,
+      "developer_outcome": "confirmed",
+      "summary": "Float equality check on money"
+    },
+    {
+      "id": "F-018",
+      "confidence": 0.81,
+      "developer_outcome": "confirmed",
+      "summary": "Hard-coded 30 days duplicates RETURN_WINDOW_DAYS"
+    },
+    {
+      "id": "F-019",
+      "confidence": 0.79,
+      "developer_outcome": "confirmed",
+      "summary": "Lock not released on early return"
+    },
+    {
+      "id": "F-020",
+      "confidence": 0.78,
+      "developer_outcome": "dismissed",
+      "summary": "Variable name could be clearer"
+    },
+    {
+      "id": "F-021",
+      "confidence": 0.77,
+      "developer_outcome": "confirmed",
+      "summary": "Missing check for empty shipping address"
+    },
+    {
+      "id": "F-022",
+      "confidence": 0.76,
+      "developer_outcome": "dismissed",
+      "summary": "Suggest using dataclass instead of dict"
+    },
+    {
+      "id": "F-023",
+      "confidence": 0.74,
+      "developer_outcome": "dismissed",
+      "summary": "Possible race condition (single-threaded worker)"
+    },
+    {
+      "id": "F-024",
+      "confidence": 0.73,
+      "developer_outcome": "confirmed",
+      "summary": "Negative quantity accepted by API"
+    },
+    {
+      "id": "F-025",
+      "confidence": 0.72,
+      "developer_outcome": "dismissed",
+      "summary": "Magic number 100 (it is cents-per-dollar)"
+    },
+    {
+      "id": "F-026",
+      "confidence": 0.71,
+      "developer_outcome": "confirmed",
+      "summary": "Rounding with round() uses banker's rounding on .5"
+    },
+    {
+      "id": "F-027",
+      "confidence": 0.68,
+      "developer_outcome": "dismissed",
+      "summary": "Docstring out of date"
+    },
+    {
+      "id": "F-028",
+      "confidence": 0.66,
+      "developer_outcome": "confirmed",
+      "summary": "Retry on 400 errors will never succeed"
+    },
+    {
+      "id": "F-029",
+      "confidence": 0.64,
+      "developer_outcome": "dismissed",
+      "summary": "Could use list comprehension"
+    },
+    {
+      "id": "F-030",
+      "confidence": 0.62,
+      "developer_outcome": "dismissed",
+      "summary": "Possible None (value validated by caller)"
+    },
+    {
+      "id": "F-031",
+      "confidence": 0.6,
+      "developer_outcome": "dismissed",
+      "summary": "Consider logging at debug level"
+    },
+    {
+      "id": "F-032",
+      "confidence": 0.58,
+      "developer_outcome": "confirmed",
+      "summary": "Webhook signature compared with == not compare_digest"
+    },
+    {
+      "id": "F-033",
+      "confidence": 0.55,
+      "developer_outcome": "dismissed",
+      "summary": "Test name does not follow convention"
+    },
+    {
+      "id": "F-034",
+      "confidence": 0.52,
+      "developer_outcome": "dismissed",
+      "summary": "Possible performance issue in 3-item loop"
+    },
+    {
+      "id": "F-035",
+      "confidence": 0.48,
+      "developer_outcome": "dismissed",
+      "summary": "Maybe handle KeyboardInterrupt"
+    },
+    {
+      "id": "F-036",
+      "confidence": 0.45,
+      "developer_outcome": "confirmed",
+      "summary": "Currency code lower-case breaks lookup"
+    },
+    {
+      "id": "F-037",
+      "confidence": 0.42,
+      "developer_outcome": "dismissed",
+      "summary": "Prefer f-string over format()"
+    },
+    {
+      "id": "F-038",
+      "confidence": 0.38,
+      "developer_outcome": "dismissed",
+      "summary": "Consider adding type hints"
+    },
+    {
+      "id": "F-039",
+      "confidence": 0.35,
+      "developer_outcome": "dismissed",
+      "summary": "Possible unicode issue (ASCII-only field)"
+    },
+    {
+      "id": "F-040",
+      "confidence": 0.3,
+      "developer_outcome": "dismissed",
+      "summary": "Speculative: may break on Python 2"
+    }
+  ]
+}
